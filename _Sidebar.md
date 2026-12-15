@@ -4,6 +4,7 @@
 - [第一次使用](https://github.com/lpp12138/CMComp/wiki/Getting-Started)
 - [社团、品书与地图](https://github.com/lpp12138/CMComp/wiki/Catalog)
 - [入队和建队](https://github.com/lpp12138/CMComp/wiki/Team)
+- [队长图解 · Google 表格](https://github.com/lpp12138/CMComp/wiki/Apps-Script)
 - [一摊多件与部分购入](https://github.com/lpp12138/CMComp/wiki/Shopping)
 - [离线与换机](https://github.com/lpp12138/CMComp/wiki/Offline)
 - [品书助手](https://github.com/lpp12138/CMComp/wiki/Assistant)
