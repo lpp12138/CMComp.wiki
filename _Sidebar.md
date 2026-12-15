@@ -1,11 +1,12 @@
-**CMComp 使用指南**
+**[打开 CMComp 网页版](https://lpp12138.github.io/CMComp/)**
 
-- [首页](Home)
-- [第一次使用](Getting-Started)
-- [查找社团和品书](Catalog)
-- [组队和采购](Team)
-- [品书助手](Assistant)
-- [离线与备份](Offline)
-- [常见问题](Troubleshooting)
+- [使用指南](https://github.com/lpp12138/CMComp/wiki/Home)
+- [第一次使用](https://github.com/lpp12138/CMComp/wiki/Getting-Started)
+- [社团、品书与地图](https://github.com/lpp12138/CMComp/wiki/Catalog)
+- [入队和建队](https://github.com/lpp12138/CMComp/wiki/Team)
+- [一摊多件与部分购入](https://github.com/lpp12138/CMComp/wiki/Shopping)
+- [离线与换机](https://github.com/lpp12138/CMComp/wiki/Offline)
+- [品书助手](https://github.com/lpp12138/CMComp/wiki/Assistant)
+- [常见问题](https://github.com/lpp12138/CMComp/wiki/Troubleshooting)
 
-[打开应用](https://lpp12138.github.io/CMComp/)
+[下载 App](https://github.com/lpp12138/CMComp/releases/latest)
