@@ -1,5 +1,7 @@
 # 第一次使用 CMComp
 
+**简体中文** · [繁體中文](https://github.com/lpp12138/CMComp/wiki/Getting-Started-zh-Hant) · [日本語](https://github.com/lpp12138/CMComp/wiki/Getting-Started-ja) · [English](https://github.com/lpp12138/CMComp/wiki/Getting-Started-en)
+
 **想先试用？** [直接打开网页版](https://lpp12138.github.io/CMComp/)，按下面的示例记一笔。已经收到邀请的朋友可以先看[入队步骤](https://github.com/lpp12138/CMComp/wiki/Team)。
 
 ## 记下第一摊

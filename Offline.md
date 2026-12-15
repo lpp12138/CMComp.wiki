@@ -1,5 +1,7 @@
 # 出发前离线检查，换机前备份
 
+**简体中文** · [繁體中文](https://github.com/lpp12138/CMComp/wiki/Offline-zh-Hant) · [日本語](https://github.com/lpp12138/CMComp/wiki/Offline-ja) · [English](https://github.com/lpp12138/CMComp/wiki/Offline-en)
+
 **去会场**，请在当天用的设备上试一次飞行模式。**换手机、换浏览器或清理数据**，先导出个人备份。下载图片和备份清单是两件事。
 
 ## 第一步，选好当天使用的入口

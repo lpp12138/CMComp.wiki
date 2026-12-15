@@ -1,5 +1,7 @@
 # 用品书助手找摊、查商品
 
+**简体中文** · [繁體中文](https://github.com/lpp12138/CMComp/wiki/Assistant-zh-Hant) · [日本語](https://github.com/lpp12138/CMComp/wiki/Assistant-ja) · [English](https://github.com/lpp12138/CMComp/wiki/Assistant-en)
+
 点右下角带星光的浮动按钮，先看「品书助手」标题下的清单名和届次。按钮挡住地图时可以拖开。想稍后继续，点向下箭头「收起助手」。点 ×「关闭助手」会清空本次对话。
 
 ## 先试一次，不用模型密钥

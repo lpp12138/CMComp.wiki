@@ -1,5 +1,7 @@
 # 和队友共用购买清单
 
+**简体中文** · [繁體中文](https://github.com/lpp12138/CMComp/wiki/Team-zh-Hant) · [日本語](https://github.com/lpp12138/CMComp/wiki/Team-ja) · [English](https://github.com/lpp12138/CMComp/wiki/Team-en)
+
 **用 Google 表格建队？** 打开[队长图文教程](https://github.com/lpp12138/CMComp/wiki/Apps-Script)，从复制模板、授权部署到邀请队员，一步步核对两个人的试单。
 
 **收到邀请的队员**直接打开链接，核对活动届次，填写队内唯一的昵称。看见「已链接」后打开「队伍列表」。无需登录 Circle.ms。首次加入需要联网。

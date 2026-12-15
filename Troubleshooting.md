@@ -1,5 +1,7 @@
 # 常见问题
 
+**简体中文** · [繁體中文](https://github.com/lpp12138/CMComp/wiki/Troubleshooting-zh-Hant) · [日本語](https://github.com/lpp12138/CMComp/wiki/Troubleshooting-ja) · [English](https://github.com/lpp12138/CMComp/wiki/Troubleshooting-en)
+
 **找不到原来的数据时，先别清浏览器数据、卸载或覆盖恢复。** 先确认使用的入口和活动届次。
 
 ## 昨天的清单不见了

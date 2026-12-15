@@ -1,5 +1,7 @@
 # 队长图解 · 用一张 Google 表格组队
 
+**简体中文** · [繁體中文](https://github.com/lpp12138/CMComp/wiki/Apps-Script-zh-Hant) · [日本語](https://github.com/lpp12138/CMComp/wiki/Apps-Script-ja) · [English](https://github.com/lpp12138/CMComp/wiki/Apps-Script-en)
+
 队长用电脑和一个 Google 账号设置一次。**全队只复制一张表**，每人加入后自动获得自己的分页，总表按商品汇总。队员在 CMComp 里操作，无需 Google 账号、OAuth 客户端 ID 或 Circle.ms 账号。
 
 已经收到邀请的队员可以直接看[怎么入队和分享需求](https://github.com/lpp12138/CMComp/wiki/Team)。下文以 C109 的「冬日小队」为例。CMComp 截图使用演示数据，标有「操作示意」的图只展示需要核对的选项。请用你自己生成的链接。

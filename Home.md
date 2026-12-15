@@ -1,8 +1,10 @@
 # CMComp 使用指南
 
-[**打开网页版**](https://lpp12138.github.io/CMComp/)　·　[下载 App](https://github.com/lpp12138/CMComp/releases/latest)　·　[遇到问题](https://github.com/lpp12138/CMComp/wiki/Troubleshooting)
+**简体中文** · [繁體中文](https://github.com/lpp12138/CMComp/wiki/Home-zh-Hant) · [日本語](https://github.com/lpp12138/CMComp/wiki/Home-ja) · [English](https://github.com/lpp12138/CMComp/wiki/Home-en)
 
 指南以公开网页版和 release-11 为准。标为「新版预览」的操作还未发布。
+
+[**打开网页版**](https://lpp12138.github.io/CMComp/)　·　[下载 App](https://github.com/lpp12138/CMComp/releases/latest)　·　[遇到问题](https://github.com/lpp12138/CMComp/wiki/Troubleshooting)
 
 **刚收到邀请？** 打开队友发来的链接，选对活动届次，填昵称。进入「队伍列表」选择参展日。只想帮朋友买东西，可以跳过 Circle.ms 登录。
 

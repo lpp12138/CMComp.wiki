@@ -1,5 +1,7 @@
 # 一摊多件，怎样避免漏买？
 
+**简体中文** · [繁體中文](https://github.com/lpp12138/CMComp/wiki/Shopping-zh-Hant) · [日本語](https://github.com/lpp12138/CMComp/wiki/Shopping-ja) · [English](https://github.com/lpp12138/CMComp/wiki/Shopping-en)
+
 **同一摊只建一次，每款商品单独一行。** 在摊位详情点「添加物品」，点「再加一行」或按回车继续。想追加商品时回到原摊位添加即可。
 
 ## 摊前核对

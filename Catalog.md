@@ -1,5 +1,7 @@
 # 查找社团、品书和摊位
 
+**简体中文** · [繁體中文](https://github.com/lpp12138/CMComp/wiki/Catalog-zh-Hant) · [日本語](https://github.com/lpp12138/CMComp/wiki/Catalog-ja) · [English](https://github.com/lpp12138/CMComp/wiki/Catalog-en)
+
 **社团图**是认摊用的小图。**品书**是社团发布的商品和价格图。看到社团图时，社团可能还没发品书。
 
 | 想做什么 | 从这里开始 |
